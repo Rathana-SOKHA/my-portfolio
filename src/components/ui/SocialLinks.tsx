@@ -19,6 +19,8 @@ export function SocialLinks({ size = 'md', limit, className }: SocialLinksProps)
         <a
           key={icon}
           href={href}
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label={label}
           title={label}
           className={cn(

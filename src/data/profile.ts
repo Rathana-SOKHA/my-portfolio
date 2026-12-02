@@ -13,8 +13,8 @@ export const profile = {
   phone: '+855 88 992 0309',
   phoneHref: 'tel:+855889920309',
   resumeUrl: '#',
-  github: { label: 'github.com/rathanasokha', href: '#' },
-  linkedin: { label: 'linkedin.com/in/rathanasokha', href: '#' },
+  github: { label: 'github.com/rathanasokha', href: 'https://github.com/Rathana-SOKHA/' },
+  linkedin: { label: 'linkedin.com/in/rathanasokha', href: 'https://www.linkedin.com/in/rathana-sokha-61754b406/' },
 }
 
 /** Replace each `#` with your real profile URL. */
