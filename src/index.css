@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens: Tailwind colours such as `bg-paper` / `border-line` read these. */
+:root {
+  --bg: #f4f3ee;
+  --surface: #f4f3ee;
+  --paper: #ffffff;
+  --ink: #000000;
+  --line: #000000;
+  --grid: #d8d8d8;
+  --accent: #7048f5;
+}
+
+[data-theme='dark'] {
+  --bg: #1c1150;
+  --surface: #241468;
+  --paper: #2b1b75;
+  --ink: #ffffff;
+  --line: #f4efff;
+  --grid: #4231a0;
+  --accent: #c3f04e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(64px + env(safe-area-inset-top, 0px));
+  }
+
+  body {
+    @apply bg-page font-mono text-sm leading-relaxed text-ink;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-normal uppercase leading-[1.05];
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* Khmer has no letter case and needs more line height. */
+  :lang(km) h1,
+  :lang(km) h2,
+  :lang(km) h3 {
+    @apply font-extrabold normal-case;
+    line-height: 1.4;
+  }
+
+  html:lang(km) body {
+    line-height: 1.85;
+  }
+}
+
+@layer components {
+  /* Skill logos are shown in greyscale to keep the page to two colours. */
+  .tech-icon {
+    filter: grayscale(1);
+  }
+  [data-theme='dark'] .tech-icon {
+    filter: grayscale(1) brightness(1.9);
+  }
+}
+
+@layer utilities {
+  /* Grid-paper backgrounds used across the page. */
+  .bg-grid {
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .bg-grid-dark {
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.14) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.14) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .bg-grid-light {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
