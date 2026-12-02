@@ -1,3 +1,6 @@
+import itAssetImage from '@/assets/projects/it-asset.png'
+import pncSelectImage from '@/assets/projects/pnc-select.png'
+import smlImage from '@/assets/projects/sml.png'
 import type { ProjectId } from '@/types'
 
 const toDataUri = (svg: string): string =>
@@ -20,5 +23,14 @@ const svgs: Record<ProjectId, string> = {
 
 /** Illustrated project thumbnails, ready to use as <img src>. */
 export const projectArt = Object.fromEntries(
-  Object.entries(svgs).map(([id, svg]) => [id, toDataUri(svg)]),
+  Object.entries(svgs).map(([id, svg]) => [
+    id,
+    id === 'weatherly'
+      ? smlImage
+      : id === 'taskboard'
+        ? itAssetImage
+        : id === 'pixelpay'
+          ? pncSelectImage
+          : toDataUri(svg),
+  ]),
 ) as Record<ProjectId, string>

@@ -8,7 +8,7 @@ import { cn } from '@/lib/cn'
 import type { ProjectCategory } from '@/types'
 
 type Filter = 'all' | ProjectCategory
-const filters: Filter[] = ['all', 'frontend', 'fullstack', 'tools']
+const filters: Filter[] = ['all', 'company', 'school', 'personal']
 
 export function Projects() {
   const { t } = useTranslation()

@@ -71,10 +71,11 @@ export const en = {
     details: "View details",
     github: "GitHub",
     demo: "Live demo",
+    private: "Private",
     categories: {
-      frontend: "Frontend",
-      fullstack: "Full-stack",
-      tools: "Tools",
+      company: "Company",
+      school: "School",
+      personal: "Personal",
     },
   },
   experience: {
@@ -169,10 +170,11 @@ export const km: Dictionary = {
     details: "មើលលម្អិត",
     github: "GitHub",
     demo: "បង្ហាញផ្ទាល់",
+    private: "ឯកជន",
     categories: {
-      frontend: "ផ្នែកខាងមុខ",
-      fullstack: "Full-stack",
-      tools: "ឧបករណ៍",
+      company: "ក្រុមហ៊ុន",
+      school: "សាលា",
+      personal: "ផ្ទាល់ខ្លួន",
     },
   },
   experience: {

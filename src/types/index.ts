@@ -36,7 +36,7 @@ export type TechIconName =
 export type SocialIconName = 'github' | 'linkedin' | 'telegram' | 'mail' | 'phone' | 'external'
 
 export type ProjectId = 'weatherly' | 'taskboard' | 'shelf' | 'pixelpay' | 'commitly' | 'dashly'
-export type ProjectCategory = 'frontend' | 'fullstack' | 'tools'
+export type ProjectCategory = 'company' | 'school' | 'personal'
 export type SkillGroupId = 'frontend' | 'backend' | 'database' | 'tools'
 
 export interface Skill {
