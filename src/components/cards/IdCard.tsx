@@ -23,7 +23,7 @@ export function IdCard() {
             className="aspect-square w-full border-3 border-black bg-neutral-300 object-cover object-[center_12%]"
           />
           <div>
-            <b className="block font-display text-xl uppercase leading-tight">{profile.name}</b>
+            <b className="block font-display text-xl uppercase leading-tight">{t.about.name}</b>
             <span className="text-xs font-bold">{t.hero.title}</span>
           </div>
           <div className="flex flex-wrap gap-1.5">

@@ -17,7 +17,7 @@ export const en = {
     switchTo: "Switch to Khmer",
   },
   hero: {
-    greeting: "HEY, I’M JOSHUA 👋",
+    greeting: "HEY, I’M RATHANA 👋",
     title: "Software Developer",
     intro: "I build scalable web applications and turn ideas into impactful products with clean, efficient code.",
     viewWork: "View my work",
@@ -26,12 +26,13 @@ export const en = {
   },
   about: {
     label: "ABOUT ME",
+    name: "Rathana Sohka",
     remote: "Remote-friendly",
-    basedIn: "Based in Manila",
+    basedIn: "Based in Cambodia",
     bio1: "I’m a software developer who likes clear interfaces and boring, reliable back ends. Over the past eight years I’ve shipped SaaS dashboards, marketing sites and internal tools for teams of every size.",
     bio2: "Outside work I mentor junior developers, contribute to open source and photograph sunsets I’m usually too late for.",
     location: "Location",
-    locationValue: "Manila, Philippines",
+    locationValue: "Khan Sen Sok, Phnom Penh, Cambodia",
     language: "Language",
     languageValue: "English, Khmer",
     focus: "Focus",
@@ -40,16 +41,16 @@ export const en = {
     statusValue: "Open to work, available from January",
     stats: {
       years: {
-        value: "8+",
-        label: "years building for the web",
+        value: "4 months",
+        label: "Internship experience",
       },
       projects: {
-        value: "40+",
-        label: "projects shipped",
+        value: "15+",
+        label: "Projects completed",
       },
       users: {
-        value: "50k+",
-        label: "active users served",
+        value: "100%",
+        label: "Committed to work and learning",
       },
     },
   },
@@ -86,12 +87,12 @@ export const en = {
   },
   contact: {
     title: "Got a project? Let’s talk!",
-    subtitle: "I usually reply within two working days by email or Telegram.",
+    subtitle: "I usually reply by Telegram or Email.",
     email: "Email",
     phoneTelegram: "Phone and Telegram",
   },
   footer: {
-    rights: "© 2026 Joshua Lapitan. All rights reserved.",
+    rights: "© 2027 Rathana Sohka. All rights reserved.",
   },
 }
 
@@ -114,7 +115,7 @@ export const km: Dictionary = {
     switchTo: "ប្តូរទៅភាសាអង់គ្លេស",
   },
   hero: {
-    greeting: "សួស្តី ខ្ញុំគឺ JOSHUA 👋",
+    greeting: "សួស្តី ខ្ញុំគឺ សុខា​​ រតនា 👋",
     title: "អ្នកអភិវឌ្ឍកម្មវិធី",
     intro: "ខ្ញុំបង្កើតកម្មវិធីគេហទំព័រដែលអាចពង្រីកបាន ហើយប្រែក្លាយគំនិតទៅជាផលិតផលដែលមានឥទ្ធិពល ដោយកូដស្អាត និងមានប្រសិទ្ធភាព។",
     viewWork: "មើលស្នាដៃខ្ញុំ",
@@ -123,12 +124,13 @@ export const km: Dictionary = {
   },
   about: {
     label: "អំពីខ្ញុំ",
+    name: "សុខា​​ រតនា",
     remote: "ធ្វើការពីចម្ងាយបាន",
-    basedIn: "មានទីតាំងនៅម៉ានីល",
+    basedIn: "មានទីតាំងនៅប្រទេសកម្ពុជា",
     bio1: "ខ្ញុំជាអ្នកអភិវឌ្ឍកម្មវិធីដែលចូលចិត្តចំណុចប្រទាក់ច្បាស់លាស់ និងប្រព័ន្ធខាងក្រោយដែលមានស្ថេរភាព។ ក្នុងរយៈពេលប្រាំបីឆ្នាំកន្លងមក ខ្ញុំបានបង្កើតផ្ទាំងគ្រប់គ្រង SaaS គេហទំព័រទីផ្សារ និងឧបករណ៍ផ្ទៃក្នុងសម្រាប់ក្រុមគ្រប់ទំហំ។",
     bio2: "ក្រៅម៉ោងធ្វើការ ខ្ញុំណែនាំអ្នកអភិវឌ្ឍវ័យក្មេង រួមចំណែកក្នុងកូដបើកចំហ និងថតរូបថ្ងៃលិចដែលខ្ញុំតែងតែទៅយឺត។",
     location: "ទីតាំង",
-    locationValue: "ម៉ានីល ហ្វីលីពីន",
+    locationValue: "ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ ប្រទេសកម្ពុជា",
     language: "ភាសា",
     languageValue: "អង់គ្លេស ខ្មែរ",
     focus: "ការផ្តោតអារម្មណ៍",
@@ -137,16 +139,16 @@ export const km: Dictionary = {
     statusValue: "ត្រៀមខ្លួនទទួលការងារ អាចចាប់ផ្តើមពីខែមករា",
     stats: {
       years: {
-        value: "៨+",
-        label: "ឆ្នាំនៃការបង្កើតគេហទំព័រ",
+        value: "៤ ខែ",
+        label: "បទពិសោធន៍ហាត់ការ",
       },
       projects: {
-        value: "៤០+",
+        value: "១៥+",
         label: "គម្រោងដែលបានបញ្ចប់",
       },
       users: {
-        value: "៥០ពាន់+",
-        label: "អ្នកប្រើសកម្មដែលបានបម្រើ",
+        value: "១០០%",
+        label: "ប្តេជ្ញាចិត្តចំពោះការងារ និងការរៀនសូត្រ",
       },
     },
   },

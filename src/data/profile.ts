@@ -7,14 +7,14 @@ export interface SocialLink {
 }
 
 export const profile = {
-  name: 'Joshua Lapitan',
-  handle: 'JOSHUA DEV',
-  email: 'joshua@example.com',
-  phone: '+63 917 000 0000',
-  phoneHref: 'tel:+639170000000',
+  name: 'Rathana Sohka',
+  handle: 'Rathana Dev',
+  email: 'rathanasokha26@gmail.com',
+  phone: '+855 88 992 0309',
+  phoneHref: 'tel:+855889920309',
   resumeUrl: '#',
-  github: { label: 'github.com/joshuadev', href: '#' },
-  linkedin: { label: 'linkedin.com/in/joshuadev', href: '#' },
+  github: { label: 'github.com/rathanasokha', href: '#' },
+  linkedin: { label: 'linkedin.com/in/rathanasokha', href: '#' },
 }
 
 /** Replace each `#` with your real profile URL. */
