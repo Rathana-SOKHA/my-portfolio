@@ -19,7 +19,7 @@ export const en = {
   hero: {
     greeting: "HEY, I’M RATHANA 👋",
     title: "Software Developer",
-    intro: "I build scalable web applications and turn ideas into impactful products with clean, efficient code.",
+    intro: "I build scalable web and mobile applications and turn ideas into impactful products with clean, efficient code.",
     viewWork: "View my work",
     resume: "Download resume",
     connect: "Connect with me",

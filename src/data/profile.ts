@@ -19,8 +19,8 @@ export const profile = {
 
 /** Replace each `#` with your real profile URL. */
 export const socialLinks: SocialLink[] = [
-  { icon: 'github', label: 'GitHub', href: '#' },
-  { icon: 'linkedin', label: 'LinkedIn', href: '#' },
-  { icon: 'telegram', label: 'Telegram', href: '#' },
+  { icon: 'github', label: 'GitHub', href: 'https://github.com/Rathana-SOKHA/' },
+  { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/rathana-sokha-61754b406/' },
+  { icon: 'telegram', label: 'Telegram', href: 'https://t.me/rathana_sokha' },
   { icon: 'mail', label: 'Email', href: `mailto:${profile.email}` },
 ]
