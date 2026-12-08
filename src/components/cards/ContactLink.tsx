@@ -14,9 +14,12 @@ interface ContactLinkProps {
 }
 
 export function ContactLink({ href, icon, label, value, wide = false, accent = false }: ContactLinkProps) {
+  const external = href.startsWith('http')
   return (
     <a
       href={href}
+      target={external ? '_blank' : undefined}
+      rel={external ? 'noopener noreferrer' : undefined}
       className={cn(
         'flex min-w-0 items-center gap-3.5 border-3 border-line px-4 py-3.5 shadow-hard transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-hard-sm',
         wide && 'sm:col-span-2',
