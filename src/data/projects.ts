@@ -29,7 +29,7 @@ export const projects: Project[] = [
     description: { en: "A reading tracker that turns highlights into a searchable library.", km: "កម្មវិធីតាមដានការអានដែលប្រែក្លាយចំណុចសំខាន់ៗទៅជាបណ្ណាល័យដែលអាចស្វែងរកបាន។" },
     stack: ["Node.js", "Tailwind", "Postgres"],
     color: 'violet',
-    githubUrl: '',
+    githubUrl: 'https://github.com/Rathana-SOKHA/hun-sen-high-school',
     demoUrl: 'https://hun-sen-high-school.vercel.app/',
   },
   {
