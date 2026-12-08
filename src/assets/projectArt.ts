@@ -1,3 +1,4 @@
+import hunsenHighschoolImage from '@/assets/projects/hunsen-highschool.png'
 import itAssetImage from '@/assets/projects/it-asset.png'
 import pncSelectImage from '@/assets/projects/pnc-select.png'
 import smlImage from '@/assets/projects/sml.png'
@@ -31,6 +32,8 @@ export const projectArt = Object.fromEntries(
         ? itAssetImage
         : id === 'pixelpay'
           ? pncSelectImage
-          : toDataUri(svg),
+          : id === 'shelf'
+            ? hunsenHighschoolImage
+            : toDataUri(svg),
   ]),
 ) as Record<ProjectId, string>

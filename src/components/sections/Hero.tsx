@@ -16,7 +16,7 @@ export function Hero() {
 
   return (
     <section id="top" className="grid border-b-3 border-line md:grid-cols-2">
-      <div className="bg-grid px-6 py-10 md:px-9">
+      <div className="bg-paper bg-grid px-6 py-10 md:px-9">
         <span className="mb-[22px] inline-block bg-violet px-2.5 py-[3px] text-xs font-bold text-white">
           {t.hero.greeting}
         </span>
